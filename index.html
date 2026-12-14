@@ -393,7 +393,7 @@ footer .panel{padding:clamp(44px,5vw,56px) clamp(24px,4vw,56px) 34px}
 <section class="sec" id="work">
   <div class="wrap">
     <div class="sh"><h2>everything, <span class="serif">in motion.</span></h2><p class="doodle">(hover to preview · click to watch)</p></div>
-    <div class="tabs" role="tablist" aria-label="Filter work" id="wtabs"><button role="tab" id="wf-all" data-f="all" aria-selected="true">everything</button><button role="tab" id="wf-reels" data-f="reels" aria-selected="false">reels · 25</button><button role="tab" id="wf-long" data-f="long" aria-selected="false">motion &amp; long-form · 4</button><button role="tab" id="wf-thumbs" data-f="thumbs" aria-selected="false">thumbnails · 6</button></div>
+    <div class="tabs" role="tablist" aria-label="Filter work" id="wtabs"><button role="tab" id="wf-all" data-f="all" aria-selected="true">everything</button><button role="tab" id="wf-reels" data-f="reels" aria-selected="false">reels · 26</button><button role="tab" id="wf-long" data-f="long" aria-selected="false">motion &amp; long-form · 4</button><button role="tab" id="wf-thumbs" data-f="thumbs" aria-selected="false">thumbnails · 6</button></div>
     <div class="bento" id="bento"></div>
   </div>
 </section>
@@ -479,6 +479,7 @@ footer .panel{padding:clamp(44px,5vw,56px) clamp(24px,4vw,56px) 34px}
 <script>
 const $=s=>document.querySelector(s);
 const R={
+ "v-ayushman-cataract":["cataract surgery on ayushman card","eye care · riti eye care","0:28"],
  "v-udaasi":["udaasi ya depression?","mental health · mann clinic","0:47"],
  "v-hpv":["hpv vaccine, explained","oncology awareness · doctor talk","1:20"],
  "v-crying":["crying without any reason","mental health awareness · ai storytelling","1:05"],
@@ -545,7 +546,7 @@ const H={
  "h-mrs-snow":["mrs snow","lyric video · kinetic type & 3d icons","0:30","motion"],
  "h-cant-fit-in":["i can't fit in","lyric video · kinetic typography","0:33","motion"]
 };
-const V=['v-udaasi','v-hpv','v-crying','v-glaucoma','v-cancer-myths','reel-brand','reel-ai-news','reel-unjob','v-eye-nutrients','v-night-drive','v-dust-eyes','v-kids-eyes','v-after-60','v-glasses','v-diet','v-riti-problem','reel-06','reel-02','reel-04','reel-05','reel-03','reel-07','reel-08','reel-09','reel-01'];
+const V=['v-ayushman-cataract','v-udaasi','v-hpv','v-crying','v-glaucoma','v-cancer-myths','reel-brand','reel-ai-news','reel-unjob','v-eye-nutrients','v-night-drive','v-dust-eyes','v-kids-eyes','v-after-60','v-glasses','v-diet','v-riti-problem','reel-06','reel-02','reel-04','reel-05','reel-03','reel-07','reel-08','reel-09','reel-01'];
 const WD=['h-mrs-snow','h-ivf','thumb-iman-style','h-cant-fit-in','h-mirchi','thumb-preston-style','thumb-cancer-podcast','thumb-aryavart-cataract'];
 const play='<span class="play"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></span>';
 function card(f){
